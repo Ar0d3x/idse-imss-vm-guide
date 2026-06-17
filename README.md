@@ -1,4 +1,5 @@
 # Guía de configuración IDSE IMSS en VM (Windows 10 + Proxmox)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20738530.svg)](https://doi.org/10.5281/zenodo.20738530)
 
 Guía técnica para resolver los problemas de compatibilidad del portal **IDSE** del **IMSS** (Instituto Mexicano del Seguro Social) - específicamente el trámite de renovación de certificado digital en sistemas Windows modernos, mediante una máquina virtual dedicada en Proxmox VE.
 

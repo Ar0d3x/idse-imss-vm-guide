@@ -1,0 +1,26 @@
+{
+  "title": "Guía de configuración IDSE IMSS en VM (Windows 10 + Proxmox): solución al bloqueo SHA-1 del applet de firma",
+  "description": "Guía técnica reproducible para resolver los problemas de compatibilidad del portal IDSE del IMSS (renovación de certificado digital) en sistemas Windows modernos, mediante una máquina virtual dedicada en Proxmox VE. Documenta la causa raíz del error applet_firma: una restricción de seguridad de Oracle Java que rechaza firmas SHA-1 generadas después del 1 de enero de 2019, y el procedimiento para resolverla de forma controlada en un entorno aislado.",
+  "creators": [
+    {
+      "name": "Nieto, David"
+    }
+  ],
+  "keywords": [
+    "IDSE",
+    "IMSS",
+    "México",
+    "Java",
+    "SHA-1",
+    "certificado digital",
+    "firma electrónica",
+    "ActiveX",
+    "Proxmox",
+    "administración tributaria",
+    "soberanía tecnológica"
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "access_right": "open"
+}
